@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071522">
+
+    <title>Luqman Hakim | Personal Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+<div class="site-shell">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="#home" class="brand" data-page="home">
+            <div class="brand-logo">LH</div>
+
+            <div class="brand-text">
+                <strong>LUQMAN HAKIM</strong>
+                <span>PERSONAL PORTFOLIO</span>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-menu" id="navMenu">
+
+            <button class="nav-link active" data-page="home">Home</button>
+
+            <button class="nav-link" data-page="biodata">
+                Biodata
+            </button>
+
+            <button class="nav-link" data-page="prestasi">
+                Prestasi
+            </button>
+
+            <button class="nav-link" data-page="impian">
+                Impian
+            </button>
+
+            <button class="nav-link" data-page="organisasi">
+                Organisasi
+            </button>
+
+            <button class="nav-link feedback-nav" data-page="feedback">
+                Kritik & Saran
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- AREA KONTEN WEBSITE -->
+    <main id="app" class="main-content">
+
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <p>Preparing portfolio...</p>
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>© <span id="year"></span> Luqman Hakim</p>
+
+        <p>
+            Built with curiosity, discipline, and purpose.
+        </p>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
